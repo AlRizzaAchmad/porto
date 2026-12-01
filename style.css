@@ -661,6 +661,33 @@ button {
     line-height: 2;
 }
 
+.about-education {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0 0 18px;
+    color: var(--white);
+    font-size: 13px;
+}
+
+.about-education-label {
+    color: var(--white);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.about-education-details {
+    display: grid;
+    gap: 4px;
+    color: var(--white);
+}
+
+.about-education-details strong {
+    color: var(--white);
+    font-size: 13px;
+}
+
 .about-languages {
     display: flex;
     flex-wrap: wrap;
